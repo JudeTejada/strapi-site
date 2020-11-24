@@ -52,7 +52,6 @@ typings/
 *.tgz
 
 # dotenv environment variable files
-.env*
 
 # gatsby files
 .cache/
@@ -71,3 +70,4 @@ yarn-error.log
 package-lock.json
 # Local Netlify folder
 .netlify
+config.bat
